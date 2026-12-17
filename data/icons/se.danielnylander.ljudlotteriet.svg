@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="16" fill="#3584e4"/><text x="64" y="80" text-anchor="middle" font-size="48" fill="white">🗣️</text></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Sound discrimination lottery</title>
+  <defs><linearGradient id="background" x2="0" y2="1"><stop stop-color="#8f71d9"/><stop offset="1" stop-color="#5c409d"/></linearGradient></defs>
+  <rect x="8" y="12" width="112" height="110" rx="25" fill="#5c409d"/>
+  <rect x="8" y="6" width="112" height="110" rx="25" fill="url(#background)"/>
+  <path d="M25 35h78v17q-14 4 0 16v24H25V68q14-5 0-16Z" fill="#fff"/><path d="M78 40v47" stroke="#d5c7ee" stroke-width="3" stroke-dasharray="4 5"/><path d="M39 54h8l11-9v36l-11-9h-8Z" fill="#8b6bd3"/><path d="M66 51q12 12 0 24" stroke="#8b6bd3" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="91" cy="47" r="4" fill="#ffd47b"/><circle cx="91" cy="79" r="4" fill="#ffd47b"/>
+</svg>
